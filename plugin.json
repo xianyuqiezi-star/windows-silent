@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "windows-silent",
+  "displayName": "Windows Silent Control",
+  "version": "1.0.0",
+  "description": "Automate Windows desktop apps silently via UI Automation, background PostMessage, and offscreen PrintWindow capture without moving your mouse or stealing focus.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "xianyuqiezi-star",
+    "url": "https://github.com/xianyuqiezi-star"
+  },
+  "homepage": "https://github.com/xianyuqiezi-star/windows-silent",
+  "repository": "https://github.com/xianyuqiezi-star/windows-silent",
+  "license": "MIT",
+  "keywords": [
+    "windows",
+    "desktop",
+    "automation",
+    "computer-use",
+    "uia",
+    "silent",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "List all currently open Windows desktop applications",
+    "Inspect the UI control tree of a background window without switching focus",
+    "Capture an offscreen screenshot of a background app and click a button silently"
+  ]
+}
